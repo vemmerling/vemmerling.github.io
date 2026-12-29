@@ -1,63 +1,166 @@
 cv:
   name: Vincent Emmerling
-  label: Master student
-  email: vemmerling@techfak.de
+  label: M.Sc. Student in Intelligent Interactive Systems
+  email: vemmerling@techfak.uni-bielefeld.de
   location: Bielefeld, Germany
-  image: ""
-  summary: Master student 
+  website: https://vemmerling.github.io
+  summary: M.Sc. student in Intelligent Interactive Systems at Bielefeld University focusing on 3D computer vision, generative modeling and language modeling.
 
   sections:
     Education:
-      - institution: Universität Bielefeld
+      - institution: Bielefeld University
         location: Bielefeld, Germany
-        url: https://https://www.uni-bielefeld.de/
+        url: https://www.uni-bielefeld.de/
         area: Intelligent Interactive Systems
-        studyType: Master
-        start_date: 2025
-        end_date: Today
-        
-      - institution: Universität Bielefeld
-        location: Bielefeld, Germany
-        url: https://https://www.uni-bielefeld.de/
-        area: Computer Scince & Cognitive Systems
-        studyType: Bachelor
-        start_date: 2020
-        end_date: 2025
-        courses: "Bachelor Thesis: Generating Partner-Adaptive Explanations: Leveraging Language Models for Dynamic Utterance Generationfrom Triples."
-        
-    Experience:
-      - company: HESSE Vorrichtungen und Fertigungstechnik GmbH
-        position: Product Designer & Rapid Prototyping
-        location: Stukenbrock, Germany
-        start_date: 2022
-        end_date: 2024
-        summary: I worked as a product designer on feasiability studies for customers collaborating on fixture desing leveraging rapid prototyping.
+        studyType: M.Sc.
+        start_date: 2025-10
+        end_date: present
         highlights:
-          - Helped establish 3D printing processes in the company
-          - Customer prototype presentations
+          - "**Concepts:** Advanced Deep Learning, Generative Modeling, 3D Computer Vision, Geometry Processing, Score Distillation Sampling"
 
+      - institution: Bielefeld University
+        location: Bielefeld, Germany
+        url: https://www.uni-bielefeld.de/
+        area: Computer Science - Cognitive Systems
+        studyType: B.Sc.
+        start_date: 2020-10
+        end_date: 2025-05
+        highlights:
+          - "**Concepts:** Foundations of Machine Learning and Neural Networks, Human-Machine Interaction, Cognitive Neuroscience, Computer Linguistics and NLP, Basics of Tactile Robotics"
+
+    Projects:
+      - name: "Student Project: Multi-View Cues for SDS-Based Depth Optimization"
+        summary: "*Jun. 2026 – Nov. 2026 · with M.Sc. Ananta R. Bhattarai, Dr. Vladislav Golyanik, Prof. Dr. Helge Rhodin*"
+        highlights:
+          - Developed a mesh-based image formation model to render multi-view cues for score distillation sampling.
+          - Adapted the Re-Depth Anything test-time optimization scheme to the new rendering model to demonstrate its feasibility.
+
+      - name: "Course Project / Research Extension: Generalization in Diffusion Models"
+        summary: "*Mar. 2026 – Sep. 2026 · with Prof. Dr. David Kappel*"
+        highlights:
+          - Extended a course project on diffusion models into a research investigation, exploring generalization by altering injected noise.
+          - Investigated factors enabling generalization effects across different dynamical regimes, leading to a [NeurIPS workshop paper](https://arxiv.org/abs/2611.03764).
+
+      - name: "M.Sc. Project: Exploring RAG Methods for Natural Language Understanding in Dialogue Systems"
+        summary: "*Oct. 2025 – Apr. 2026 · with Dr. Olga Abramov*"
+        highlights:
+          - Evaluated RAG methods for natural language understanding of user questions in an adaptive explanation agent.
+          - Developed a two-stage embedding and filtering pipeline for question matching.
+          - Results published as a [conference paper at SIGDIAL 2026](https://aclanthology.org/2026.sigdial-1.34/).
+
+      - name: "B.Sc. Thesis: Generating Partner-Adaptive Explanations: Leveraging Language Models for Dynamic Utterance Generation from Triples"
+        summary: "*Nov. 2024 – May 2025 · with Dr.-Ing. Hendric Voß, Dr. Amelie Robrecht-Hilbig*"
+        highlights:
+          - Compared and evaluated eight LLMs for generating utterances from structured data while avoiding hallucinations.
+          - Developed a custom hallucination metric with demonstrated alignment with human ratings, highlighting challenges in automatic language evaluation.
+          - Results published as a [workshop paper at LREC 2026](https://aclanthology.org/2026.resourceful-4.14/).
+
+      - name: "B.Sc. Project: 3D Model Creation for Visually Impaired Students"
+        summary: "*Oct. 2024 – Apr. 2025 · with M.Sc. Dustin Matzel*"
+        highlights:
+          - Developed an automated pipeline for extracting room geometry from CAD floor-plan data to generate 3D meshes.
+          - Generated and positioned braille room numbers within the resulting meshes, producing accessible 3D-printable floor plans for indoor navigation by visually impaired students.
+
+    Publications:
+      - title: The role of injected noise in diffusion model generalization
+        authors:
+          - Vincent Emmerling*
+          - Felix Günther*
+          - David Kappel
+        publisher: 2nd Workshop on Principles of Generative Modeling (PriGM), NeurIPS 2026
+        summary: Vincent Emmerling\*, Felix Günther\*, David Kappel (\* equal contribution)
+        url: https://arxiv.org/abs/2611.03764
+        date: 2026-11
+
+      - title: Exploring Retrieval Augmented Generation Approaches for Natural Language Question Understanding
+        authors:
+          - Christoph Kowalski*
+          - Amelie Sophie Robrecht-Hilbig
+          - Vincent Emmerling*
+          - Stefan Kopp
+        publisher: 27th Annual Meeting of the Special Interest Group on Discourse and Dialogue (SIGDIAL), 2026
+        summary: Christoph Kowalski\*, Amelie Sophie Robrecht-Hilbig, Vincent Emmerling\*, Stefan Kopp (\* equal contribution)
+        url: https://aclanthology.org/2026.sigdial-1.34/
+        date: 2026-08
+
+      - title: Evaluating Large Language Model-based Natural Language Generation for Modular Dialog Systems
+        authors:
+          - Vincent Emmerling*
+          - Christoph Kowalski*
+          - Amelie Sophie Robrecht-Hilbig*
+          - Stefan Kopp
+        publisher: Fourth Workshop on the Role of Resources in the Age of Large Language Models (RESOURCEFUL), LREC 2026
+        summary: Vincent Emmerling\*, Christoph Kowalski\*, Amelie Sophie Robrecht-Hilbig\*, Stefan Kopp (\* equal contribution)
+        url: https://aclanthology.org/2026.resourceful-4.14/
+        date: 2026-05
+
+    Experience:
+      - company: Social Cognitive Systems Group, Bielefeld University
+        position: "Student Assistant – Project A01: Adaptive Explanation Generation (TRR 318)"
+        location: Bielefeld, Germany
+        start_date: 2026-01
+        end_date: 2026-12
+        summary: Jan. 2026 – Dec. 2026
+        highlights:
+          - Contributed to a graph-based explanation agent.
+          - Developed strategies for LLM-based user simulation.
+
+      - company: Social Cognitive Systems Group, Bielefeld University
+        position: Student Assistant – Social Cognitive Systems Group
+        location: Bielefeld, Germany
+        start_date: 2025-06
+        end_date: 2025-12
+        summary: Jun. 2025 – Dec. 2025
+        highlights:
+          - Contributed to the development of internal Docker-based systems for distributing computational workloads across face detection, ASR, TTS, and gesture generation services.
+          - Contributed to the integration of an internal LLM load-balancing and routing system.
+
+      - company: Zentrale Anlaufstelle Barrierefrei, Stiftung Innovation in der Hochschullehre
+        position: Developer – Digital Accessibility Checking and Simulation
+        location: Bielefeld, Germany
+        start_date: 2025-06
+        end_date: 2025-10
+        summary: Jun. 2025 – Oct. 2025
+        highlights:
+          - Developer for the DACHS platform, contributed to the scoring and evaluation systems.
+          - "Finished product: [dachs.zab.uni-bielefeld.de](https://dachs.zab.uni-bielefeld.de/)"
+
+      - company: Social Cognitive Systems Group, Bielefeld University
+        position: "Student Assistant – Project A01: Adaptive Explanation Generation (TRR 318)"
+        location: Bielefeld, Germany
+        start_date: 2024-07
+        end_date: 2025-06
+        summary: Jul. 2024 – Jun. 2025
+        highlights:
+          - Conceptualization and implementation of graph database architecture including API, migration and tests based on Neo4j.
+          - Finetuning and prompt design for an adaptive explanation agent system.
+
+      - company: HESSE Vorrichtungen und Fertigungstechnik GmbH
+        position: Working Student – Technical Product Designer
+        location: Stukenbrock-Senne
+        url: https://hesse-vorrichtungen.de/
+        start_date: 2022-09
+        end_date: 2024-06
+        summary: Sep. 2022 – Jun. 2024
+        highlights:
+          - Designed mechanical and mechatronic components, fixtures, robot grippers, and custom tooling for internal and customer projects using SolidWorks.
+          - Developed technical concepts, performed customer feasibility studies, and rapid prototyping using 3D printing.
+          - Helped establish 3D printing procedures and workflows.
 
     Skills:
-      - name: Pytorch
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "LLM Finetuning, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+      - name: Languages
+        keywords: [Python, Java]
+      - name: AI/ML
+        keywords: [PyTorch, PyTorch3D, HF-Transformers, Scikit-learn, NumPy]
+      - name: Concepts
+        keywords: [Transformers, Diffusion Models, Score Distillation Sampling, Language Modeling, CAD Modeling]
 
     Languages:
       - name: German
-        summary: "Native speaker"
-
+        summary: Native
       - name: English
-        summary: "Fluent"
+        summary: Fluent in speech and text
 
     Interests:
-      - name: Physics
-        icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
- 
-    Projects:
-      - name: Automatic generation of 3D printable room plans for visually impaired students
-        summary: In this project I developed a method to read in available map data of university floor plans and automatically generate 3D mesh files containing braille room numbers for visually impaired students.
-        start_date: 2024
-        end_date: 2025
+      - name: Personal
+        keywords: [Climbing, Hiking, Mountain Biking, 3D Printing]

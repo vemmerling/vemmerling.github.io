@@ -2,15 +2,14 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: M.Sc. student in Intelligent Interactive Systems, <a href='https://www.uni-bielefeld.de/'>Bielefeld University</a>
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: true # crops the image to make it circular
 
-
-selected_papers: false # includes a list of papers marked as "selected={true}"
+selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 
 announcements:
@@ -24,5 +23,5 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a master student at <a href='https://www.uni-bielefeld.de/fakultaeten/technische-fakultaet/'>Universität Bielefeld</a> in the Intelligent Interactive Systems program.
-My interests are Visual Computing, ML and deep learning, as a student research assitant I am gathering research experience and contributing to various projects.
+I am a master's student in the Intelligent Interactive Systems program at the <a href='https://www.uni-bielefeld.de/fakultaeten/technische-fakultaet/'>Faculty of Technology, Bielefeld University</a>.
+My work focuses on 3D computer vision, generative modeling and language modeling. As a student research assistant, I am gathering research experience and contributing to various projects.
